@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏坛_杏坛书院研学研学课程_杏坛文化社区教育</title>
+<meta name="description" content="杏坛书院是立足杏坛的教育文化品牌，提供书院研学、师资研修、社区教育、书香沙龙等服务，深耕杏坛文化传承，共育终身学习者。">
+<meta name="keywords" content="杏坛,杏坛书院,杏坛教育,杏坛研学,杏坛文化,杏坛社区教育,杏坛书香">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.xingtan-academy.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "杏坛书院",
+  "alternateName": "杏坛教育文化中心",
+  "url": "https://www.xingtan-academy.example/",
+  "description": "杏坛书院立足杏坛，专注书院研学、师资研修、社区教育与书香文化活动，累计服务学员超6800人次。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杏坛",
+    "streetAddress": "杏坛文化街 12 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-0000",
+    "contactType": "education service"
+  },
+  "foundingDate": "2012-09-28",
+  "numberOfEmployees": {"@type": "QuantitativeValue", "value": 42}
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-deep:#134240;
+  --brand-soft:#2f8079;
+  --accent:#c98a2b;
+  --accent-soft:#f3e2c4;
+  --ink:#1b2422;
+  --ink-2:#3d4a47;
+  --line:#d8e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(19,66,64,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.4vw,1.95rem)}
+h3{font-size:clamp(1.08rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.25rem,2vw,1.55rem);
+  font-weight:800;letter-spacing:.16em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-soft),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;font-weight:800;
+}
+.logo small{display:block;font-size:.58rem;letter-spacing:.28em;color:var(--ink-2);font-weight:500}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-2);font-weight:500;transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a:focus{background:#e6efee;color:var(--brand-deep)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .85rem;border-radius:9px;font-size:.9rem;cursor:pointer;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 58%,var(--brand-soft) 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -55% 55%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(243,226,196,.20),transparent 68%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,3vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);color:#fff;margin-bottom:.5em}
+.hero h1 span{color:var(--accent-soft)}
+.hero-lead{font-size:clamp(.98rem,1.2vw,1.08rem);color:#d9ecea;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#241a08}
+.btn-primary:hover{background:#dd9a37;color:#241a08;transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,138,43,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--accent-soft);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c4dedb;letter-spacing:.05em}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:52em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;margin-bottom:.55em;text-transform:uppercase;
+}
+.alt{background:#ffffff}
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(19,66,64,.16);border-color:#bfd3d0}
+.card h3{margin-bottom:.4em;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6em}
+.card-figure{border-radius:11px;overflow:hidden;margin-bottom:1rem}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-figure img{transform:scale(1.05)}
+.tag{
+  display:inline-block;background:#e8f1f0;color:var(--brand-deep);
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;margin:0 .35rem .4rem 0;letter-spacing:.04em;
+}
+.meta{font-size:.8rem;color:#6a7a77;letter-spacing:.03em}
+
+/* ---------- course filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  padding:.35rem 0;min-width:11rem;outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-note{
+  display:none;padding:1rem 1.2rem;border:1px dashed var(--brand-soft);border-radius:12px;
+  background:#eef6f5;color:var(--brand-deep);font-size:.92rem;
+}
+.empty-note.show{display:block}
+
+/* ---------- timeline / process ---------- */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:s}
+.steps li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.steps li::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--accent-soft);
+  line-height:1;margin-bottom:.4rem;
+}
+.steps h3{font-size:1.02rem;margin-bottom:.35em}
+.steps p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- quote / gallery ---------- */
+.quote-band{
+  background:linear-gradient(115deg,#eaf3f2,#dcecea);
+  border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.quote-band figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.quote-band img{aspect-ratio:1/1;object-fit:cover}
+blockquote{margin:0 0 1rem;font-size:clamp(1.02rem,1.7vw,1.28rem);line-height:1.8;color:var(--brand-deep);font-weight:600}
+.quote-band cite{font-style:normal;font-size:.88rem;color:var(--ink-2)}
+.quote-band ul{margin:1.1rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.quote-band li{margin-bottom:.4rem}
+
+/* ---------- news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:border-color .25s,transform .25s;
+}
+.news-item:hover{border-color:var(--brand-soft);transform:translateY(-3px)}
+.news-item h3{margin-bottom:.3em}
+.news-item p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7em}
+.like-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:all .22s;
+}
+.icon-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);background:#eef6f5}
+.icon-btn.liked,.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#6b4a12}
+.icon-btn.liked svg,.icon-btn.saved svg{fill:var(--accent)}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.85rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.2rem;
+  box-shadow:0 4px 14px rgba(19,66,64,.06);
+}
+details[open]{border-color:var(--brand-soft)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start}
+.form-field{margin-bottom:1rem}
+.form-field label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.35rem;font-weight:600}
+.form-field input,.form-field textarea,.form-field select{
+  width:100%;font:inherit;font-size:.93rem;padding:.65rem .85rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.form-field textarea{min-height:110px;resize:vertical}
+.form-note{font-size:.8rem;color:#6a7a77;margin-top:.5rem}
+.form-status{
+  display:none;margin-top:.9rem;padding:.7rem 1rem;border-radius:10px;
+  background:#e8f4ee;color:#1d6b45;border:1px solid #b6ddc7;font-size:.9rem;
+}
+.form-status.show{display:block}
+.contact-figure{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:1rem}
+.contact-figure img{aspect-ratio:16/10;object-fit:cover}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.contact-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+.contact-list strong{color:var(--brand-deep)}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--brand-deep);color:#c9e0dd;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem)}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#c9e0dd;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-soft)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-about p{font-size:.9rem;color:#a9c6c3}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.82rem;color:#8fb2ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(19,66,64,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:620px}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block}
+  .main-nav{width:100%;margin-left:0;display:none}
+  .main-nav.open{display:block;padding:.5rem 0 .8rem}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.65rem .9rem}
+  .g-3,.g-2,.contact-grid,.quote-band,.footer-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .quote-band img{aspect-ratio:16/10}
+  .hero::after{display:none}
+}
+@media (max-width:480px){
+  .logo small{display:none}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="杏坛书院首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>
+      <span>杏坛<small>XINGTAN ACADEMY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">书院概览</a></li>
+        <li><a href="#courses">杏坛课程</a></li>
+        <li><a href="#process">研学历程</a></li>
+        <li><a href="#news">杏坛资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与报名</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>在杏坛，让学与行<span>同频生长</span></h1>
+        <p class="hero-lead">杏坛书院扎根杏坛十四年，以书院研学、师资研修、社区教育与书香沙龙四类课程为主线，陪伴六千余位学员在真实场景中读经典、习礼仪、通古今。我们相信，好的教育不急于给出答案，而是为每一次提问留出足够宽的回响。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看杏坛课程</a>
+          <a class="btn btn-ghost" href="#contact">预约到院参观</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>14 年</b><span>书院教学积累</span></div>
+          <div><b>6800+</b><span>累计服务学员</span></div>
+          <div><b>36 门</b><span>常设杏坛课程</span></div>
+          <div><b>92%</b><span>学员续报意愿</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="杏坛书院开放日上，讲师在庭院中与学员围坐交流，桌面上摊开着讲义与笔记">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Xingtan</span>
+        <h2>杏坛书院：一间把课堂搬进生活场景的独立书房</h2>
+        <p>杏坛书院成立于 2012 年秋，选址杏坛文化街一座三层旧楼，前身是沿街的旧书铺。我们把阅览室、讲堂、手作工坊与小型展览空间合在一处，让学习不必发生在封闭的教室里。日常运营由 42 位全职教习与顾问共同承担，其中既有长期从事古文字、礼制史研究的学者，也有擅长阅读指导与儿童教育的实践型教师。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80" alt="杏坛书院阅览室一角，木质书架按经史子集分类摆放，读者在长桌前安静阅读">
+          </figure>
+          <h3>十二万册馆藏与开放阅读</h3>
+          <p>书院图书按经、史、子、集与地方文献分区，另设儿童绘本与教育理论两架。持书院的杏坛读者卡即可在开放时段自由取阅，每月更新一次主题书单，由教习撰写导读卡片夹在书中，方便读者带着问题继续往下读。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="杏坛书院讲堂内部，长桌与木椅整齐排列，前方悬挂手写书法的卷轴">
+          </figure>
+          <h3>讲堂与小型展陈空间</h3>
+          <p>一层讲堂可容纳六十人，二层展陈区每季度更换一次主题展，曾举办砚台拓片展、地方家谱展与手抄本修复展。展陈不只供观看，多数展期会同步配套两场实践体验，让观众动手完成一件小作品。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="杏坛书院手作工坊中，学员在长桌上练习装帧与拓印，桌上散放纸张与工具">
+          </figure>
+          <h3>手作工坊与地方共创</h3>
+          <p>工坊常备装帧、拓印、篆刻与造纸四类工具，课程以周末短程为主。书院还与杏坛本地的手艺人、社区书店联合发起共创计划，把学员作品整理成小册子，留在社区图书角供居民借阅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Xingtan Courses</span>
+        <h2>杏坛课程体系：从入门体验到系统研修</h2>
+        <p>杏坛课程按对象与深度分为四类，可先按关键词筛选，再用右上角搜索框检索课程名称与讲师。所有课程均以班级制推进，每班不超过二十人，结课后提供学习记录与后续阅读建议。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="研学" aria-pressed="false">书院研学</button>
+        <button class="chip" data-filter="师资" aria-pressed="false">师资研修</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区教育</button>
+        <button class="chip" data-filter="书香" aria-pressed="false">书香沙龙</button>
+        <div class="search-box">
+          <input type="search" id="courseSearch" placeholder="搜索课程或讲师" aria-label="搜索杏坛课程或讲师姓名">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的杏坛课程，换个关键词试试，或直接联系书院教习为你推荐合适的学习路径。</p>
+      <div class="grid g-3" id="courseGrid">
+        <article class="card" data-tags="研学" data-name="杏坛晨读与经典导读 陈砚秋">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="杏坛晨读课上，学员在窗边朗读经典文本，阳光落在书页上">
+          </figure>
+          <h3>杏坛晨读与经典导读</h3>
+          <p>每周三清晨开课，从《论语》《学记》讲起，以逐章细读的方式训练提问与释义能力。课程不追求背诵量，重点在于把一句话放回它所属的时代语境中去理解。</p>
+          <p><span class="tag">研学</span><span class="tag">12 周</span><span class="tag">陈砚秋</span></p>
+          <p class="meta">开课时间：周三 07:30 · 面向成人</p>
+        </article>
+        <article class="card" data-tags="研学" data-name="杏坛礼制行走研学 沈一鹤">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="杏坛礼制行走研学现场，学员沿石板路观察地方建筑的题刻与门额">
+          </figure>
+          <h3>杏坛礼制行走研学</h3>
+          <p>以实地走访为主，沿着杏坛老街的祠堂、碑廊与旧书院遗址行走，观察门额、楹联与碑刻中的礼制信息。每次行走前安排一次室内导读，行走后提交观察记录。</p>
+          <p><span class="tag">研学</span><span class="tag">6 次</span><span class="tag">沈一鹤</span></p>
+          <p class="meta">开课时间：周六全天 · 面向成人</p>
+        </article>
+        <article class="card" data-tags="师资" data-name="杏坛教师阅读指导研修 林知禾">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="杏坛师资研修现场，教师围坐讨论阅读指导方案，白板上写满问题框架">
+          </figure>
+          <h3>教师阅读指导研修</h3>
+          <p>面向中小学语文与阅读课教师，围绕提问设计、课堂讨论组织与读后表达三个环节展开。每期安排真实课例拆解，学员需在课程中完成一份可用于本班的阅读指导方案。</p>
+          <p><span class="tag">师资</span><span class="tag">8 周</span><span class="tag">林知禾</span></p>
+          <p class="meta">开课时间：周末半天 · 面向在职教师</p>
+        </article>
+        <article class="card" data-tags="师资" data-name="杏坛教习核心素养工作坊 周慕文">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="杏坛教习工作坊小组讨论场景，几位教师围桌记录笔记">
+          </figure>
+          <h3>教习核心素养工作坊</h3>
+          <p>聚焦讲台表达、反馈语言与学习评估三项基本功，采用录像回看与同伴评议的方式。工作坊设有三次模拟授课，每次课后当天给出书面反馈意见。</p>
+          <p><span class="tag">师资</span><span class="tag">10 周</span><span class="tag">周慕文</span></p>
+          <p class="meta">开课时间：周四晚间 · 面向教育从业者</p>
+        </article>
+        <article class="card" data-tags="社区" data-name="杏坛亲子共读计划 苏晚舟">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80" alt="杏坛亲子共读活动现场，家长与孩子并排坐着共读绘本">
+          </figure>
+          <h3>亲子共读计划</h3>
+          <p>面向 4 至 9 岁儿童家庭，每期围绕一个主题选择五本图画书，由社区教习带领做说、画、演三种延伸活动。家长在共读后进行亲子对话练习，教习现场答疑。</p>
+          <p><span class="tag">社区</span><span class="tag">5 次</span><span class="tag">苏晚舟</span></p>
+          <p class="meta">开课时间：周日上午 · 面向亲子家庭</p>
+        </article>
+        <article class="card" data-tags="社区" data-name="杏坛邻里书房志愿岗 何朗">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1529148482759-b35b25c5f217?auto=format&fit=crop&w=700&q=80" alt="杏坛邻里书房里，志愿者整理书架并登记借阅册">
+          </figure>
+          <h3>邻里书房志愿岗</h3>
+          <p>面向社区居民招募书房志愿者，提供图书分类、借阅登记与活动协助三类岗位。上岗前完成两次基础培训，服务满三十小时可获颁杏坛社区服务记录证书。</p>
+          <p><span class="tag">社区</span><span class="tag">滚动报名</span><span class="tag">何朗</span></p>
+          <p class="meta">服务时间：工作日与周末均可预约</p>
+        </article>
+        <article class="card" data-tags="书香" data-name="杏坛夜话读书沙龙 顾清和">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=700&q=80" alt="杏坛夜话读书沙龙，学员在暖光下围坐夜谈，桌面放着茶盏与书本">
+          </figure>
+          <h3>杏坛夜话读书沙龙</h3>
+          <p>每月一期，围绕一本主题书展开两小时的自由讨论。沙龙不设讲台，主持人只负责推进话题与时间，每位参与者至少准备一个问题或一段引文。</p>
+          <p><span class="tag">书香</span><span class="tag">每月一期</span><span class="tag">顾清和</span></p>
+          <p class="meta">开课时间：周五 19:00 · 面向所有读者</p>
+        </article>
+        <article class="card" data-tags="书香" data-name="杏坛装帧与纸张手作 白榆">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=80" alt="杏坛手作课上，学员制作线装册页，桌上有锥子、棉线与裁好的内页">
+          </figure>
+          <h3>装帧与纸张手作</h3>
+          <p>从折页、打眼到穿线，完成一本可书写的线装册页。课程同步讲解纸张的纤维特性与保存方法，学员可自带旧书页进行修补练习。</p>
+          <p><span class="tag">书香</span><span class="tag">4 次</span><span class="tag">白榆</span></p>
+          <p class="meta">开课时间：周六下午 · 面向所有读者</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Learning Path</span>
+        <h2>一门杏坛课程的四段研学历程</h2>
+        <p>我们避免把学习做成一次性的活动，每一门杏坛课程都按同样的节奏推进，让学员在进入、共学、实践与延伸之间获得连续的体验。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>入门问询</h3>
+          <p>先聊清楚学习目的与时间安排，教习据学员基础匹配班次，避免选错深度导致中途放弃。</p>
+        </li>
+        <li>
+          <h3>共学研读</h3>
+          <p>以文本细读与小组讨论为主，每次课留出提问时间，鼓励学员带着真实困惑来上课。</p>
+        </li>
+        <li>
+          <h3>场景实践</h3>
+          <p>把课堂所学带到行走、手作或社区服务中，用一次具体行动检验理解是否成立。</p>
+        </li>
+        <li>
+          <h3>课后延伸</h3>
+          <p>结课不等于结束，书院提供延伸书单、写作小组与后续课程建议，学习节奏由学员自定。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="quote-band">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="杏坛书院教习在讲堂内与学员交谈，手持一本翻开的讲义">
+        </figure>
+        <div>
+          <span class="eyebrow">Faculty Voice</span>
+          <blockquote>“杏坛最值得保留的东西不是课程表，而是课堂里那种愿意慢下来的耐心。一个问题被反复追问三遍，答案往往比我们最初想象的更清楚。”</blockquote>
+          <cite>沈一鹤 · 杏坛书院课程总监，礼制史方向研究十二年</cite>
+          <ul>
+            <li>每班不超过二十人，确保每位学员都有发言空间</li>
+            <li>课程结束提供个人学习记录，包含课堂参与与延伸建议</li>
+            <li>教习每季度进行内部教研，课程内容逐年修订</li>
+            <li>学员可凭课程凭证免费使用书院阅览室与数据库</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Xingtan News</span>
+        <h2>杏坛资讯与阅读手记</h2>
+        <p>书院的动态、教研记录与学员手记在此更新。喜欢的内容可以点赞或收藏，收藏后会保存在本机浏览器中，方便下次浏览。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <h3>杏坛冬季课程名录发布，新增两门地方文献课程</h3>
+          <p class="meta">2026 年 12 月 1 日 · 教务公告</p>
+          <p>2026 年冬季杏坛课程名录已完成编排，共收录 36 门课程。本期新增《杏坛地方文献整理入门》与《碑刻拓片读法》两门，均安排在周末，便于在职学员参与。名录可在书院前台领取，也可在报名页面查看打印版。</p>
+          <div class="like-row">
+            <button class="icon-btn like" data-count="128" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.3 12c-1.8 4.4-9.3 9-9.3 9z"/></svg><span>128</span> 有用</button>
+            <button class="icon-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <h3>教研随笔：如何给一节阅读课留下可回答的问题</h3>
+          <p class="meta">2026 年 11 月 18 日 · 教研记录</p>
+          <p>林知禾在教师研修课上提到，问题的质量决定了讨论的深度。书院把课堂提问分为回忆、推断、评价三层，并在备课时逐一标注。本周教研中，六位教习共同修订了小学高年级的四份课例，把过于笼统的提问改写成有明确入口的小问题。</p>
+          <div class="like-row">
+            <button class="icon-btn like" data-count="96" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.3 12c-1.8 4.4-9.3 9-9.3 9z"/></svg><span>96</span> 有用</button>
+            <button class="icon-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <h3>学员手记：在杏坛行走的那六个周六</h3>
+          <p class="meta">2026 年 11 月 5 日 · 学员分享</p>
+          <p>一位参加礼制行走研学的学员记下自己的变化：走过祠堂不只拍照，而是开始留意门额的题字与大梁的斗拱；回到讲堂后，把当天的观察写成一千字札记。她说，最大的收获是学会把“看见”和“看懂”之间那道距离补上。</p>
+          <div class="like-row">
+            <button class="icon-btn like" data-count="214" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.3 12c-1.8 4.4-9.3 9-9.3 9z"/></svg><span>214</span> 有用</button>
+            <button class="icon-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <h3>邻里书房第三季度共借阅图书 4370 册次</h3>
+          <p class="meta">2026 年 10 月 20 日 · 社区动态</p>
+          <p>由杏坛书院与三个社区联合运营的邻里书房，第三季度共借阅图书 4370 册次，其中儿童绘本占比接近六成。志愿者何朗介绍，暑假期间新增的晚班开放时段显著提升了亲子家庭的到馆率，接下来计划把晚间开放扩展到每周四天。</p>
+          <div class="like-row">
+            <button class="icon-btn like" data-count="75" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.3 12c-1.8 4.4-9.3 9-9.3 9z"/></svg><span>75</span> 有用</button>
+            <button class="icon-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于杏坛课程的常见问答</h2>
+        <p>以下问题整理自书院的咨询记录，如仍有疑问，可直接在报名表单中留言，教务会在两个工作日内回复。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>没有国学基础，可以报名杏坛的经典导读课吗？</summary>
+          <p>可以。经典导读课程默认学员没有专门基础，第一周会用一次课说明文本的成书背景与阅读方法。课程按章节推进，讲义中附有白话释义与注释，课后还会提供延伸阅读书目，方便补足术语方面的空白。</p>
+        </details>
+        <details>
+          <summary>杏坛的课程适合什么年龄段？</summary>
+          <p>导师制研学与书香沙龙主要面向成年人；师资研修面向在职教师与教育从业者；亲子共读计划面向 4 至 9 岁儿童及其家长。选课前建议先与教务沟通学习目的，我们会给出班次建议，不做硬性推销。</p>
+        </details>
+        <details>
+          <summary>报名之后可以转让或延期吗？</summary>
+          <p>开课前七天可申请一次延期，顺延至下一期同课程班次。因个人原因无法参加的，可在开课前三天内将名额转让给亲友，需将受让人的姓名与联系方式告知教务，以便安排名单与材料。</p>
+        </details>
+        <details>
+          <summary>书院是否提供线上课程或录播回看？</summary>
+          <p>部分读书沙龙与教研分享会提供线上同步，主讲课程以线下为主，暂不提供完整录播。若学员因工作出差缺席一次课，可向教习索取当次课堂要点与讨论问题清单，用于自主补读。</p>
+        </details>
+        <details>
+          <summary>行走研学与手作课程需要注意什么？</summary>
+          <p>行走研学以步行观察为主，建议穿舒适的平底鞋，携带遮阳帽与饮用水，雨天将改为室内碑拓观看。手作课程涉及裁纸与穿线工具，请按教习指引操作，学员可自备围裙与旧书页用于练习。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>联系杏坛书院与报名入口</h2>
+        <p>欢迎先到书院参观，看看阅览室与讲堂的实际状态，再决定是否报名。填写下方表单后，教务将与你确认到院时间与感兴趣的方向。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="enrollForm" novalidate>
+          <div class="form-field">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="请填写真实姓名" required>
+          </div>
+          <div class="form-field">
+            <label for="phone">手机号</label>
+            <input type="tel" id="phone" name="phone" placeholder="用于接收开课通知" inputmode="numeric" required>
+          </div>
+          <div class="form-field">
+            <label for="direction">感兴趣的方向</label>
+            <select id="direction" name="direction">
+              <option>书院研学</option>
+              <option>师资研修</option>
+              <option>社区教育</option>
+              <option>书香沙龙</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">想了解的问题</label>
+            <textarea id="message" name="message" placeholder="例如：希望参加周末班，目前没有基础，希望了解课程节奏与费用"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交报名意向</button>
+          <p class="form-note">提交即表示同意教务通过手机号与你联系，信息仅用于课程安排。</p>
+          <p class="form-status" id="formStatus" role="status">已收到你的报名意向，教务将在两个工作日内与您电话确认。</p>
+        </form>
+        <div>
+          <figure class="contact-figure">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="杏坛书院临街门面，木质门扇半开，门口摆着写有开放时间的木牌">
+          </figure>
+          <ul class="contact-list">
+            <li><strong>地址：</strong>杏坛文化街 12 号（三层旧楼，一层为阅览室）</li>
+            <li><strong>开放时间：</strong>周二至周日 09:00—20:30，周一闭馆整架</li>
+            <li><strong>咨询电话：</strong>400-000-0000（工作日 09:00—18:00）</li>
+            <li><strong>到访建议：</strong>周末午后堂内课程较多，建议提前一天预约参观时段</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-about">
+      <h4>杏坛书院</h4>
+      <p>杏坛书院以阅读、行走与实践为方法，服务成人学习者、在职教师与社区家庭，持续推动杏坛本土文化的当下讲述。</p>
+    </div>
+    <div>
+      <h4>课程</h4>
+      <ul>
+        <li><a href="#courses">书院研学</a></li>
+        <li><a href="#courses">师资研修</a></li>
+        <li><a href="#courses">社区教育</a></li>
+        <li><a href="#courses">书香沙龙</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>书院</h4>
+      <ul>
+        <li><a href="#about">书院概览</a></li>
+        <li><a href="#process">研学历程</a></li>
+        <li><a href="#news">杏坛资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系</h4>
+      <ul>
+        <li><a href="#contact">报名与参观</a></li>
+        <li><a href="#contact">交通指引</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 杏坛书院 · 保留所有权利</span>
+    <span>杏坛教育文化中心 | 内容更新于 2026 年 12 月</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('courseSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKw = !kw || name.toLowerCase().indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show){ shown++; }
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    toast(kw ? '已按“' + kw + '”检索杏坛课程' : '已显示全部杏坛课程');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      toast(liked ? '感谢点赞，已计入本篇热度' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已收藏，可在本机浏览记录中查看' : '已取消收藏');
+    });
+  });
+
+  /* 报名表单反馈 */
+  var form = document.getElementById('enrollForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name){ toast('请先填写姓名'); document.getElementById('name').focus(); return; }
+    if(!/^1\d{10}$/.test(phone)){ toast('请填写 11 位手机号，便于教务联系'); document.getElementById('phone').focus(); return; }
+    status.classList.add('show');
+    toast('报名意向已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
